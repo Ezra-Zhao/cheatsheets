@@ -2,15 +2,15 @@
 
 [![Stars](https://img.shields.io/github/stars/Ezra-Zhao/cheatsheets?style=social)](https://github.com/Ezra-Zhao/cheatsheets/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-100 张一页速查表，全部合在这一个仓里。查命令不用再翻文档，也不用在几十个仓之间跳。
+103 张一页速查表，全部合在这一个仓里。查命令不用再翻文档，也不用在几十个仓之间跳。
 
 命令行核心系列（git、docker、grep、awk 等 15 张）的每条命令都实跑验证过才写进去；其余各表对照原项目官方文档逐条核实。命令行与专题组有中文版，热门工具组为西语/葡语版，英文版见各表「语言」列。
 
 > 如果这些表帮你省下了查文档的时间，点一个 ⭐ 就好。我在公开挑战把这个账号的 star 从 5 做到 20,000，每周一在 [X](https://x.com/EzraZhao64144) 上报一次实数。
 
-**English**: 100 one-page cheatsheets in a single repo. The 15 core command-line sheets (git, docker, grep, awk, …) had every command run and verified before it went in; the rest were checked line by line against the upstream docs. See the language column in each table for English / Spanish / Portuguese editions.
+**English**: 103 one-page cheatsheets in a single repo. The 17 core command-line sheets (git, docker, grep, awk, …) had every command run and verified before it went in; the rest were checked line by line against the upstream docs. See the language column in each table for English / Spanish / Portuguese editions.
 
-## 命令行核心（15）
+## 命令行核心（17）
 
 | 速查表 | 说明 | 语言 | 单仓 |
 |---|---|---|---|
@@ -23,14 +23,16 @@
 | [grep](sheets/grep/) | 文本搜索：模式、上下文输出与管道用法 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/grep-cheatsheet) |
 | [jq](sheets/jq/) | JSON 处理：过滤、重组与管道配方 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/jq-cheatsheet) |
 | [kubectl](sheets/kubectl/) | Kubernetes：资源查看、排障与上下文切换 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/kubectl-cheatsheet) |
+| [lsof](sheets/lsof/) | 查谁占用：端口、文件与进程句柄 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/lsof-cheatsheet) |
 | [regex](sheets/regex/) | 正则表达式：语法、分组、断言与常用模式 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/regex-cheatsheet) |
 | [sql](sheets/sql/) | SQL：查询、联表、聚合与窗口函数 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/sql-cheatsheet) |
 | [ssh](sheets/ssh/) | 远程登录：密钥、隧道、跳板与配置 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/ssh-cheatsheet) |
 | [systemd](sheets/systemd/) | 服务管理：unit、journalctl 与开机自启 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/systemd-cheatsheet) |
+| [tar](sheets/tar/) | 归档打包：创建、查看、解包与压缩 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/tar-cheatsheet) |
 | [tmux](sheets/tmux/) | 终端复用：会话、窗格与快捷键 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/tmux-cheatsheet) |
 | [vim](sheets/vim/) | 编辑器：移动、编辑、宏与寄存器 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/vim-cheatsheet) |
 
-## 工具与专题（11）
+## 工具与专题（12）
 
 | 速查表 | 说明 | 语言 | 单仓 |
 |---|---|---|---|
@@ -45,6 +47,7 @@
 | [prompt-arsenal](sheets/prompt-arsenal/) | 提示词武器库：12 个场景的成套提示词 | 中文 · ES · PT | [单仓](https://github.com/Ezra-Zhao/prompt-arsenal-cheatsheet) |
 | [sre-datacenter-interview](sheets/sre-datacenter-interview/) | SRE / 数据中心面试要点速查 | 中文 · ES · PT | [单仓](https://github.com/Ezra-Zhao/sre-datacenter-interview-cheatsheet) |
 | [terminal-superpowers](sheets/terminal-superpowers/) | 终端效率技巧合集 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/terminal-superpowers-cheatsheet) |
+| [typescript](sheets/typescript/) | 类型系统：标注、泛型与常见模式 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/typescript-cheatsheet) |
 
 ## 热门工具速查 · 西语/葡语（74）
 
