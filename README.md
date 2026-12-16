@@ -2,13 +2,13 @@
 
 [![Stars](https://img.shields.io/github/stars/Ezra-Zhao/cheatsheets?style=social)](https://github.com/Ezra-Zhao/cheatsheets/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-103 张一页速查表，全部合在这一个仓里。查命令不用再翻文档，也不用在几十个仓之间跳。
+104 张一页速查表，全部合在这一个仓里。查命令不用再翻文档，也不用在几十个仓之间跳。
 
 命令行核心系列（git、docker、grep、awk 等 15 张）的每条命令都实跑验证过才写进去；其余各表对照原项目官方文档逐条核实。命令行与专题组有中文版，热门工具组为西语/葡语版，英文版见各表「语言」列。
 
 > 如果这些表帮你省下了查文档的时间，点一个 ⭐ 就好。我在公开挑战把这个账号的 star 从 5 做到 20,000，每周一在 [X](https://x.com/EzraZhao64144) 上报一次实数。
 
-**English**: 103 one-page cheatsheets in a single repo. The 17 core command-line sheets (git, docker, grep, awk, …) had every command run and verified before it went in; the rest were checked line by line against the upstream docs. See the language column in each table for English / Spanish / Portuguese editions.
+**English**: 104 one-page cheatsheets in a single repo. The 17 core command-line sheets (git, docker, grep, awk, …) had every command run and verified before it went in; the rest were checked line by line against the upstream docs. See the language column in each table for English / Spanish / Portuguese editions.
 
 ## 命令行核心（17）
 
@@ -32,7 +32,7 @@
 | [tmux](sheets/tmux/) | 终端复用：会话、窗格与快捷键 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/tmux-cheatsheet) |
 | [vim](sheets/vim/) | 编辑器：移动、编辑、宏与寄存器 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/vim-cheatsheet) |
 
-## 工具与专题（12）
+## 工具与专题（13）
 
 | 速查表 | 说明 | 语言 | 单仓 |
 |---|---|---|---|
@@ -41,6 +41,7 @@
 | [ai-agent-security](sheets/ai-agent-security/) | AI Agent 安全要点速查 | 中文 · ES · PT | [单仓](https://github.com/Ezra-Zhao/ai-agent-security-cheatsheet) |
 | [ai-coding](sheets/ai-coding/) | AI 编程工具与用法速查 | 中文 · ES · PT | [单仓](https://github.com/Ezra-Zhao/ai-coding-cheatsheet) |
 | [ai-video-dubbing](sheets/ai-video-dubbing/) | AI 视频配音流程速查 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/ai-video-dubbing-cheatsheet) |
+| [computer-use-agents](sheets/computer-use-agents/) | 桌面操控智能体选型：Skydive 与开源平替对比、上手与安全清单 | 中文 · EN | [单仓](https://github.com/Ezra-Zhao/computer-use-agents-cheatsheet) |
 | [desubscribe](sheets/desubscribe/) | 退订与取消订阅入口速查 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/desubscribe-cheatsheet) |
 | [linux-devops](sheets/linux-devops/) | Linux 与 DevOps 常用操作速查 | 中文 · ES · PT | [单仓](https://github.com/Ezra-Zhao/linux-devops-cheatsheet) |
 | [osint](sheets/osint/) | 开源情报（OSINT）工具与方法速查 | 中文 | [单仓](https://github.com/Ezra-Zhao/osint-cheatsheet) |
