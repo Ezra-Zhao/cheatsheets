@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  @page { size: 1080px 3400px; margin: 0; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    width:1080px;
+    background:#070b16;
+    font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;
+    color:#e8ecf4;
+    padding:56px 56px 44px 56px;
+  }
+  .kicker { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:14px; }
+  .kicker .series { color:#ffb020; font-size:26px; font-weight:700; letter-spacing:2px; }
+  .kicker .series span { color:#8b93a7; font-weight:400; }
+  .kicker .author { color:#8b93a7; font-size:22px; }
+  h1 { font-size:88px; font-weight:900; letter-spacing:2px; line-height:1.12; color:#ffffff; }
+  h1 .num { color:#ffb020; }
+  .sub { margin-top:18px; font-size:29px; line-height:1.5; color:#aeb6c9; }
+  .sub b { color:#57d7ff; font-weight:700; }
+  .group { margin-top:34px; }
+  .group-label {
+    display:inline-block; font-size:21px; font-weight:700; letter-spacing:4px;
+    padding:4px 14px; border-radius:6px; margin-bottom:14px; color:#0a0e1a;
+  }
+  .row {
+    display:flex; align-items:stretch; gap:20px;
+    background:#0d1322; border:1px solid #1d2742; border-radius:14px;
+    padding:20px 24px; margin-bottom:14px;
+  }
+  .port { min-width:196px; display:flex; flex-direction:column; justify-content:center; }
+  .port .no { font-size:58px; font-weight:900; line-height:1; color:#ffffff; font-family:"DejaVu Sans Mono",monospace; }
+  .port .proto { font-size:19px; color:#8b93a7; margin-top:6px; }
+  .body { flex:1; }
+  .svc { font-size:31px; font-weight:800; }
+  .svc .plain { color:#c9d2e4; font-weight:400; font-size:27px; }
+  .incident { margin-top:9px; font-size:24.5px; line-height:1.45; color:#98a2ba; }
+  .year {
+    display:inline-block; font-size:21px; font-weight:800; color:#0a0e1a;
+    border-radius:5px; padding:1px 9px; margin-right:10px; vertical-align:2px;
+  }
+  .c-remote .group-label, .c-remote .year { background:#ff5a5a; }
+  .c-file .group-label, .c-file .year { background:#ffb020; }
+  .c-web .group-label, .c-web .year { background:#3ddc84; }
+  .c-db .group-label, .c-db .year { background:#57d7ff; }
+  .c-home .group-label, .c-home .year { background:#b78bff; }
+  .c-remote .svc { color:#ff8585; } .c-file .svc { color:#ffc44d; }
+  .c-web .svc { color:#6fe3a1; } .c-db .svc { color:#85e3ff; } .c-home .svc { color:#cdaaff; }
+  .defense {
+    margin-top:36px; border:2px solid #3ddc84; border-radius:14px;
+    padding:24px 28px; background:#0a1a12;
+    font-size:29px; line-height:1.55; color:#dff5e7;
+  }
+  .defense .tag {
+    display:inline-block; background:#3ddc84; color:#0a0e1a; font-weight:900;
+    font-size:22px; letter-spacing:2px; border-radius:6px; padding:3px 12px; margin-right:14px; vertical-align:3px;
+  }
+  .defense b { color:#3ddc84; }
+  .foot { margin-top:26px; font-size:20px; line-height:1.6; color:#69738c; }
+  .foot .src { color:#8b93a7; }
+</style>
+</head>
+<body>
+  <div class="kicker">
+    <div class="series">端口速查表 <span>// PORTS CHEATSHEET</span></div>
+    <div class="author">喜乐的工程师 · Joyful Engineer</div>
+  </div>
+  <h1>最先被敲的 <span class="num">12</span> 扇门</h1>
+  <div class="sub">端口 = 程序在电脑上守的<b>门牌号</b>。门开着不可怕，<b>忘了锁</b>才可怕——下面每扇门，都真出过事。</div>
+
+  <div class="group c-remote">
+    <div class="group-label">远程管理</div>
+    <div class="row"><div class="port"><div class="no">22</div><div class="proto">TCP</div></div>
+      <div class="body"><div class="svc">SSH <span class="plain">远程登录服务器敲命令的正门</span></div>
+      <div class="incident"><span class="year">2024</span>XZ Utils 后门事件：常用压缩库被植入后门，专盯 SSH 登录，CISA 发紧急通告（CVE-2024-3094）</div></div></div>
+    <div class="row"><div class="port"><div class="no">23</div><div class="proto">TCP</div></div>
+      <div class="body"><div class="svc">Telnet <span class="plain">最老牌的远程登录，账密明文过网线</span></div>
+      <div class="incident"><span class="year">2016</span>Mirai 僵尸网络：靠出厂默认密码扫开摄像头和路由器，组网打流量攻击（FBI 通告）</div></div></div>
+    <div class="row"><div class="port"><div class="no">3389</div><div class="proto">TCP</div></div>
+      <div class="body"><div class="svc">RDP <span class="plain">把 Windows 桌面远程搬到你面前</span></div>
+      <div class="incident"><span class="year">2019</span>BlueKeep：没打补丁的 RDP 登录前就能被接管，CISA 与 NSA 联名警告（CVE-2019-0708）</div></div></div>
+  </div>
+
+  <div class="group c-file">
+    <div class="group-label">文件共享</div>
+    <div class="row"><div class="port"><div class="no">21</div><div class="proto">TCP</div></div>
+      <div class="body"><div class="svc">FTP <span class="plain">传文件的老通道，账密同样明文</span></div>
+      <div class="incident"><span class="year">2011</span>vsftpd 后门：官网三天内下载的安装包被换了货，触发后多开一个后门端口（CVE-2011-2523）</div></div></div>
+    <div class="row"><div class="port"><div class="no">445</div><div class="proto">TCP</div></div>
+      <div class="body"><div class="svc">SMB <span class="plain">Windows 文件共享，办公室传文件靠它</span></div>
+      <div class="incident"><span class="year">2017</span>WannaCry 勒索蠕虫：一台传一台，几天内波及 150 多个国家、20 多万台电脑（CISA 通告）</div></div></div>
+  </div>
+
+  <div class="group c-web">
+    <div class="group-label">网站</div>
+    <div class="row"><div class="port"><div class="no">80·443</div><div class="proto">TCP</div></div>
+      <div class="body"><div class="svc">HTTP / HTTPS <span class="plain">网站的大门，风险多在门后的程序</span></div>
+      <div class="incident"><span class="year">2014</span>Heartbleed 心脏出血：加密库有洞，能从服务器内存里读出密钥，全球网站连夜换证书（CVE-2014-0160）</div></div></div>
+  </div>
+
+  <div class="group c-db">
+    <div class="group-label">数据库</div>
+    <div class="row"><div class="port"><div class="no">3306</div><div class="proto">TCP</div></div>
+      <div class="body"><div class="svc">MySQL <span class="plain">存会员和订单的常用数据库</span></div>
+      <div class="incident"><span class="year">2020</span>PLEASE_READ_ME 勒索：专挑弱口令，8.3 万台服务器、25 万个数据库被窃挂牌出售（Guardicore）</div></div></div>
+    <div class="row"><div class="port"><div class="no">6379</div><div class="proto">TCP</div></div>
+      <div class="body"><div class="svc">Redis <span class="plain">极快的内存数据库，默认不设密码</span></div>
+      <div class="incident"><span class="year">2023</span>P2PInfect 蠕虫：钻没防护的 Redis 传播，公网上测到 30 多万台敞着的 Redis（Unit 42）</div></div></div>
+    <div class="row"><div class="port"><div class="no">27017</div><div class="proto">TCP</div></div>
+      <div class="body"><div class="svc">MongoDB <span class="plain">文档型数据库，老版本默认不查身份</span></div>
+      <div class="incident"><span class="year">2017</span>MongoDB 勒索潮：两周内 2.8 万余台无密码数据库被删库留勒索条（GDI Foundation 统计）</div></div></div>
+    <div class="row"><div class="port"><div class="no">9200</div><div class="proto">TCP</div></div>
+      <div class="body"><div class="svc">Elasticsearch <span class="plain">搜索型数据库，敞开谁都能读写</span></div>
+      <div class="incident"><span class="year">2020</span>「Meow」攻击：不勒索、直接删，几天内清掉近 4,000 个没上锁的数据库（Comparitech 披露）</div></div></div>
+    <div class="row"><div class="port"><div class="no">1434</div><div class="proto">UDP</div></div>
+      <div class="body"><div class="svc">SQL Server <span class="plain">微软数据库的解析服务，老系统多见</span></div>
+      <div class="incident"><span class="year">2003</span>Slammer 蠕虫：只有 376 字节，10 分钟感染约 7.5 万台服务器，拖慢全球网络（CAIDA）</div></div></div>
+  </div>
+
+  <div class="group c-home">
+    <div class="group-label">你家的门</div>
+    <div class="row"><div class="port"><div class="no">7547</div><div class="proto">TCP</div></div>
+      <div class="body"><div class="svc">TR-069 <span class="plain">运营商远程管你家路由器的通道</span></div>
+      <div class="incident"><span class="year">2016</span>德国电信断网：Mirai 变种钻这扇门，约 90 万台路由器集体掉线（德国电信通报）</div></div></div>
+  </div>
+
+  <div class="defense"><span class="tag">守门</span>能不开就不开；必须开的只对白名单开；从外面进来先过 <b>VPN 或跳板机</b>；默认密码必改，补丁及时打——这张表里大半事件，补丁在出事前就有了。</div>
+
+  <div class="foot">
+    <span class="src">资料来源：CISA · FBI · NSA · CVE.org · Guardicore · Unit 42 · CAIDA · GDI Foundation · Comparitech · 德国电信</span><br>
+    防御向科普，不提供攻击方法 · 喜乐的工程师 / Joyful Engineer · PMP · MIT License
+  </div>
+</body>
+</html>

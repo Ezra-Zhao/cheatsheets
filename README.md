@@ -2,13 +2,13 @@
 
 [![Stars](https://img.shields.io/github/stars/Ezra-Zhao/cheatsheets?style=social)](https://github.com/Ezra-Zhao/cheatsheets/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-104 张一页速查表，全部合在这一个仓里。查命令不用再翻文档，也不用在几十个仓之间跳。
+105 张一页速查表，全部合在这一个仓里。查命令不用再翻文档，也不用在几十个仓之间跳。
 
 命令行核心系列（git、docker、grep、awk 等 15 张）的每条命令都实跑验证过才写进去；其余各表对照原项目官方文档逐条核实。命令行与专题组有中文版，热门工具组为西语/葡语版，英文版见各表「语言」列。
 
 > 如果这些表帮你省下了查文档的时间，点一个 ⭐ 就好。我在公开挑战把这个账号的 star 从 5 做到 20,000，每周一在 [X](https://x.com/EzraZhao64144) 上报一次实数。
 
-**English**: 104 one-page cheatsheets in a single repo. The 17 core command-line sheets (git, docker, grep, awk, …) had every command run and verified before it went in; the rest were checked line by line against the upstream docs. See the language column in each table for English / Spanish / Portuguese editions.
+**English**: 105 one-page cheatsheets in a single repo. The 17 core command-line sheets (git, docker, grep, awk, …) had every command run and verified before it went in; the rest were checked line by line against the upstream docs. See the language column in each table for English / Spanish / Portuguese editions.
 
 ## 命令行核心（17）
 
@@ -32,7 +32,7 @@
 | [tmux](sheets/tmux/) | 终端复用：会话、窗格与快捷键 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/tmux-cheatsheet) |
 | [vim](sheets/vim/) | 编辑器：移动、编辑、宏与寄存器 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/vim-cheatsheet) |
 
-## 工具与专题（13）
+## 工具与专题（14）
 
 | 速查表 | 说明 | 语言 | 单仓 |
 |---|---|---|---|
@@ -45,6 +45,7 @@
 | [desubscribe](sheets/desubscribe/) | 退订与取消订阅入口速查 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/desubscribe-cheatsheet) |
 | [linux-devops](sheets/linux-devops/) | Linux 与 DevOps 常用操作速查 | 中文 · ES · PT | [单仓](https://github.com/Ezra-Zhao/linux-devops-cheatsheet) |
 | [osint](sheets/osint/) | 开源情报（OSINT）工具与方法速查 | 中文 | [单仓](https://github.com/Ezra-Zhao/osint-cheatsheet) |
+| [ports](sheets/ports/) | 端口速查：最先被敲的 12 扇门，每扇配一件真实事件 | 中文 · EN | [单仓](https://github.com/Ezra-Zhao/ports-cheatsheet) |
 | [prompt-arsenal](sheets/prompt-arsenal/) | 提示词武器库：12 个场景的成套提示词 | 中文 · ES · PT | [单仓](https://github.com/Ezra-Zhao/prompt-arsenal-cheatsheet) |
 | [sre-datacenter-interview](sheets/sre-datacenter-interview/) | SRE / 数据中心面试要点速查 | 中文 · ES · PT | [单仓](https://github.com/Ezra-Zhao/sre-datacenter-interview-cheatsheet) |
 | [terminal-superpowers](sheets/terminal-superpowers/) | 终端效率技巧合集 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/terminal-superpowers-cheatsheet) |
