@@ -2,13 +2,162 @@
 
 [![Stars](https://img.shields.io/github/stars/Ezra-Zhao/cheatsheets?style=social)](https://github.com/Ezra-Zhao/cheatsheets/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-105 张一页速查表，全部合在这一个仓里。查命令不用再翻文档，也不用在几十个仓之间跳。
+**命令想不起来、官方文档又太长？** 105 张一页速查表全收在这一个仓里：不用在几十个仓之间跳，按你手头的任务就能找到那张表（见下方「按任务找表」）。
 
-命令行核心系列（git、docker、grep、awk 等 15 张）的每条命令都实跑验证过才写进去；其余各表对照原项目官方文档逐条核实。命令行与专题组有中文版，热门工具组为西语/葡语版，英文版见各表「语言」列。
+- **本仓有什么**：命令行核心 17 张 ＋ 工具与专题 14 张 ＋ 热门工具西/葡双语 74 张，共 105 张；完整索引在下方三组表里
+- **怎么找**：按场景找 → 下方「按任务找表」；按表名找 → 下方完整索引；全文搜索 → [网页版](https://ezra-zhao.github.io/cheatsheet-pages/)
+- **怎么投稿**：缺的那张还没有？照 [CONTRIBUTING.md](CONTRIBUTING.md) 补一张进来——维护者只审不写，模板在 [template/TEMPLATE.md](template/TEMPLATE.md)
+
+质量口径：命令行核心系列（git、docker、grep、awk 等 17 张）的每条命令都实跑验证过才写进去；其余各表对照原项目官方文档逐条核实。命令行与专题组有中文版，热门工具组为西语/葡语版，英文版见各表「语言」列。
 
 > 如果这些表帮你省下了查文档的时间，点一个 ⭐ 就好。我在公开挑战把这个账号的 star 从 5 做到 20,000，每周一在 [X](https://x.com/EzraZhao64144) 上报一次实数。
 
-**English**: 105 one-page cheatsheets in a single repo. The 17 core command-line sheets (git, docker, grep, awk, …) had every command run and verified before it went in; the rest were checked line by line against the upstream docs. See the language column in each table for English / Spanish / Portuguese editions.
+**English**: Can't remember the command, and the docs are a novel? All 105 one-page cheatsheets live in this one repo — find them by the job you're doing (task index below), or contribute the one that's missing (see CONTRIBUTING.md; the maintainer reviews, contributors write). The 17 core command-line sheets (git, docker, grep, awk, …) had every command run and verified before it went in; the rest were checked line by line against the upstream docs. See the language column in each table for English / Spanish / Portuguese editions.
+
+## 🗂️ 按任务找表
+
+同一个仓，两种找法：这里按「你正在干什么」分 12 组；按表名查的完整索引在再下方（命令行核心 / 工具与专题 / 热门工具三组表）。
+
+### 🔧 故障排查时
+
+- [curl](sheets/curl/) — 接口不通、下载失败时调 HTTP
+- [lsof](sheets/lsof/) — 查谁占了端口、文件与进程句柄
+- [systemd](sheets/systemd/) — 服务起不来、查 journal 日志
+- [linux-devops](sheets/linux-devops/) — Linux 与 DevOps 排障合集
+- [claude-bughunter](sheets/claude-bughunter/) — 让 Claude 帮你找 bug
+
+### 🖥️ 日常运维
+
+- [ssh](sheets/ssh/) — 远程登录、密钥、隧道与跳板机
+- [tmux](sheets/tmux/) — 会话、窗格，断线不丢活
+- [tar](sheets/tar/) — 打包、查看、解包与压缩
+- [find-xargs](sheets/find-xargs/) — 按条件找文件并批量处理
+- [terminal-superpowers](sheets/terminal-superpowers/) — 终端效率技巧合集
+- [digup](sheets/digup/) — 忘了文件名，用一句话找文件
+
+### 🔤 文本与数据处理
+
+- [awk](sheets/awk/) — 按列切分、统计文本
+- [grep](sheets/grep/) — 在文件里搜内容、看上下文
+- [jq](sheets/jq/) — 处理 JSON：过滤与重组
+- [regex](sheets/regex/) — 正则：语法、分组、断言与常用模式
+- [sql](sheets/sql/) — 查询、联表、聚合与窗口函数
+
+### ☁️ 容器与云
+
+- [docker](sheets/docker/) — 容器 run、日志、卷与 Compose
+- [kubectl](sheets/kubectl/) — K8s 资源查看、排障与上下文切换
+- [nvke](sheets/nvke/) — 在自己的 GPU 机器上开托管式 K8s
+- [aws-emulator](sheets/aws-emulator/) — aws-emulator 上手速查
+- [floci](sheets/floci/) — 本地 AWS 模拟器 Floci
+
+### 🛡️ 安全自查
+
+- [ports](sheets/ports/) — 最先被敲的 12 个端口，每扇配一件真实事件
+- [osint](sheets/osint/) — 开源情报（OSINT）工具与方法
+- [ai-agent-security](sheets/ai-agent-security/) — AI Agent 安全要点清单
+- [codex-security](sheets/codex-security/) — codex-security 上手速查
+- [openshell](sheets/openshell/) — OpenShell 安全速查
+- [pentagi](sheets/pentagi/) — 自主渗透测试（仅限授权环境）
+- [security-audit](sheets/security-audit/) — security-audit 上手速查
+- [ifixai](sheets/ifixai/) — agent 上线公开前先审一遍
+
+### 💻 开发工具
+
+- [git](sheets/git/) — 提交、分支、rebase 与 reflog 救急
+- [vim](sheets/vim/) — 移动、编辑、宏与寄存器
+- [typescript](sheets/typescript/) — 类型标注、泛型与常见模式
+- [astryx](sheets/astryx/) — Meta 开源设计系统 Astryx
+- [chrome-devtools-mcp](sheets/chrome-devtools-mcp/) — 用 MCP 驱动 Chrome DevTools 调试
+- [e2e](sheets/e2e/) — e2e（TesterArmy）测试速查
+- [craft-anything](sheets/craft-anything/) — 洁净室逆向与重建引擎
+- [open-code-review](sheets/open-code-review/) — 阿里的 AI 代码审查工具 ocr
+- [spec-kit](sheets/spec-kit/) — 规格驱动开发工具包 Spec Kit
+- [worktrunk](sheets/worktrunk/) — worktrunk 上手速查
+
+### 🤖 AI 与 Agent
+
+- [agent-internet](sheets/agent-internet/) — AI Agent 联网能力速查
+- [ai-coding](sheets/ai-coding/) — AI 编程助手速查
+- [computer-use-agents](sheets/computer-use-agents/) — 桌面操控智能体选型与安全清单
+- [prompt-arsenal](sheets/prompt-arsenal/) — 12 个场景的成套提示词
+- [agent-desktop](sheets/agent-desktop/) — agent-desktop 上手速查
+- [anatomy](sheets/anatomy/) — 把抽象概念造成实体机器来讲的 skill
+- [auto-ontology](sheets/auto-ontology/) — NVIDIA 本体构建工具上手
+- [caveman](sheets/caveman/) — 让编程 agent 省 token 的工具
+- [cc-switch](sheets/cc-switch/) — CC Switch 上手速查
+- [cli-anything](sheets/cli-anything/) — 把任何软件变成给 agent 用的 CLI
+- [codebase-memory-mcp](sheets/codebase-memory-mcp/) — 给代码 agent 的记忆 MCP
+- [context-mode](sheets/context-mode/) — 把工具原始输出挡在上下文之外的 MCP
+- [cursor-plugins](sheets/cursor-plugins/) — Cursor 插件速查
+- [dsh-free-model](sheets/dsh-free-model/) — 不用 API key 用前沿模型（DeepSeek Harness）
+- [dsh-go](sheets/dsh-go/) — 把编程 agent 装进安卓手机
+- [dsh-superagent](sheets/dsh-superagent/) — 给仓库配一个值班 agent
+- [ffmpeg-skill](sheets/ffmpeg-skill/) — ffmpeg 的 agent skill 版
+- [game-studios](sheets/game-studios/) — Claude Code Game Studios 上手
+- [ha-mcp](sheets/ha-mcp/) — ha-mcp 上手速查
+- [harness2](sheets/harness2/) — 让 agent 改写自己指令的框架（Google Research）
+- [hindsight](sheets/hindsight/) — 会学习的 agent 记忆
+- [impeccable](sheets/impeccable/) — 给编程 agent 的设计指令集
+- [improve](sheets/improve/) — 贵模型审库写计划、便宜模型照着执行
+- [lightpanda](sheets/lightpanda/) — 为 agent 与自动化而生的无头浏览器
+- [litellm](sheets/litellm/) — 一个 endpoint 接 100+ 模型
+- [local-ai](sheets/local-ai/) — 本地跑 AI 上手
+- [mattpocock-skills](sheets/mattpocock-skills/) — 给编程 agent 的工程 skills
+- [mika](sheets/mika/) — 住在安卓手机里的 agent
+- [orca](sheets/orca/) — 多个编程 agent 并行跑的工作台
+- [paperclip](sheets/paperclip/) — 管一家 agent 公司
+- [plannotator](sheets/plannotator/) — 在浏览器里圈点批注 agent 的计划与 diff
+- [ponytail](sheets/ponytail/) — 让 agent 先想后写的规则 skill
+- [skillevaluator](sheets/skillevaluator/) — SkillEvaluator 上手速查
+- [superpowers](sheets/superpowers/) — Superpowers 上手速查
+- [t3code](sheets/t3code/) — 从手机遥控你电脑上的编程 agent
+- [thinkrail](sheets/thinkrail/) — JetBrains 孵化的 agent IDE
+- [unslop](sheets/unslop/) — 把界面里的「AI 味」逐项改掉
+
+### 🎬 多媒体与内容创作
+
+- [ffmpeg](sheets/ffmpeg/) — 转码、剪辑、抽帧与合并
+- [ai-video-dubbing](sheets/ai-video-dubbing/) — AI 视频多语种配音流程
+- [ai-voice](sheets/ai-voice/) — 本地语音与 AI 语音
+- [vibevoice](sheets/vibevoice/) — VibeVoice 上手速查
+- [hyperframes](sheets/hyperframes/) — HyperFrames 上手速查
+- [ppt-master](sheets/ppt-master/) — PPT Master 上手速查
+- [postiz](sheets/postiz/) — 社媒排期发布 Postiz
+- [marketingskills](sheets/marketingskills/) — 给 agent 的 40+ 营销 skills
+- [text-to-cad](sheets/text-to-cad/) — 让 agent 用文字画 CAD
+
+### 🧰 桌面、效率与生活
+
+- [adobe-free-alternatives](sheets/adobe-free-alternatives/) — Adobe 各软件的免费替代品对照
+- [desubscribe](sheets/desubscribe/) — SaaS 免费/自托管替代品与退订入口
+- [android-ad-cleaner](sheets/android-ad-cleaner/) — 去掉安卓系统广告
+- [cleanyourtv](sheets/cleanyourtv/) — CleanYourTV 上手速查
+- [diplay](sheets/diplay/) — 在车机安卓屏上用 CarPlay
+- [helium](sheets/helium/) — 不盯着你的 Chromium 隐私浏览器
+- [vorssaint](sheets/vorssaint/) — macOS 菜单栏全能小工具集
+- [misterdownloadmanager](sheets/misterdownloadmanager/) — Mister Download Manager 上手速查
+- [filee](sheets/filee/) — 拖一拖就转换文件格式
+- [knowledge-work-plugins](sheets/knowledge-work-plugins/) — knowledge-work-plugins 上手速查
+- [open-notebook](sheets/open-notebook/) — Open Notebook 上手速查
+- [horizon](sheets/horizon/) — 自托管 AI 新闻雷达
+- [tiny11](sheets/tiny11/) — 把 Windows 11 做轻
+
+### 🎯 求职与面试
+
+- [sre-datacenter-interview](sheets/sre-datacenter-interview/) — SRE / 数据中心面试要点
+- [ai-job-search](sheets/ai-job-search/) — 在自己机器上跑的 AI 求职工具
+
+### 📖 学习与教育
+
+- [openmaic](sheets/openmaic/) — 几分钟生成一间 AI 教室（清华 MAIC）
+- [word-atlas](sheets/word-atlas/) — IELTS 词汇：一词一图
+- [supervisor-skills](sheets/supervisor-skills/) — 给博士生的 AI 副导师
+
+### 📈 金融与投资
+
+- [daily-stock-analysis](sheets/daily-stock-analysis/) — daily_stock_analysis 上手速查
+- [kronos](sheets/kronos/) — 金融 K 线基础模型 Kronos（信号先回测再谈）
 
 ## 命令行核心（17）
 
@@ -139,6 +288,10 @@
 - [速查表网页版](https://ezra-zhao.github.io/cheatsheet-pages/)：全部速查表的可搜索网页版
 
 每张表也保留了单仓（见各行「单仓」列），内容与本仓同步源一致；本仓是今后的主入口。
+
+## 参与投稿
+
+新表、补条目、纠错、补语言版本都欢迎，全部走 PR：维护者只审不写，内容由投稿者自备。格式、事实核查要求与审核流程见 [CONTRIBUTING.md](CONTRIBUTING.md)，起稿模板见 [template/TEMPLATE.md](template/TEMPLATE.md)。
 
 ## License
 
