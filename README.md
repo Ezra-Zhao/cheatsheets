@@ -2,17 +2,17 @@
 
 [![Stars](https://img.shields.io/github/stars/Ezra-Zhao/cheatsheets?style=social)](https://github.com/Ezra-Zhao/cheatsheets/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-**命令想不起来、官方文档又太长？** 105 张一页速查表全收在这一个仓里：不用在几十个仓之间跳，按你手头的任务就能找到那张表（见下方「按任务找表」）。
+**命令想不起来、官方文档又太长？** 107 张一页速查表全收在这一个仓里：不用在几十个仓之间跳，按你手头的任务就能找到那张表（见下方「按任务找表」）。
 
-- **本仓有什么**：命令行核心 17 张 ＋ 工具与专题 14 张 ＋ 热门工具西/葡双语 74 张，共 105 张；完整索引在下方三组表里
+- **本仓有什么**：命令行核心 19 张 ＋ 工具与专题 14 张 ＋ 热门工具西/葡双语 74 张，共 107 张；完整索引在下方三组表里
 - **怎么找**：按场景找 → 下方「按任务找表」；按表名找 → 下方完整索引；全文搜索 → [网页版](https://ezra-zhao.github.io/cheatsheet-pages/)
 - **怎么投稿**：缺的那张还没有？照 [CONTRIBUTING.md](CONTRIBUTING.md) 补一张进来——维护者只审不写，模板在 [template/TEMPLATE.md](template/TEMPLATE.md)
 
-质量口径：命令行核心系列（git、docker、grep、awk 等 17 张）的每条命令都实跑验证过才写进去；其余各表对照原项目官方文档逐条核实。命令行与专题组有中文版，热门工具组为西语/葡语版，英文版见各表「语言」列。
+质量口径：命令行核心系列（git、docker、grep、awk 等 19 张）的每条命令都实跑验证过才写进去；其余各表对照原项目官方文档逐条核实。命令行与专题组有中文版，热门工具组为西语/葡语版，英文版见各表「语言」列。
 
 > 如果这些表帮你省下了查文档的时间，点一个 ⭐ 就好。我在公开挑战把这个账号的 star 从 5 做到 20,000，每周一在 [X](https://x.com/EzraZhao64144) 上报一次实数。
 
-**English**: Can't remember the command, and the docs are a novel? All 105 one-page cheatsheets live in this one repo — find them by the job you're doing (task index below), or contribute the one that's missing (see CONTRIBUTING.md; the maintainer reviews, contributors write). The 17 core command-line sheets (git, docker, grep, awk, …) had every command run and verified before it went in; the rest were checked line by line against the upstream docs. See the language column in each table for English / Spanish / Portuguese editions.
+**English**: Can't remember the command, and the docs are a novel? All 107 one-page cheatsheets live in this one repo — find them by the job you're doing (task index below), or contribute the one that's missing (see CONTRIBUTING.md; the maintainer reviews, contributors write). The 19 core command-line sheets (git, docker, grep, awk, …) had every command run and verified before it went in; the rest were checked line by line against the upstream docs. See the language column in each table for English / Spanish / Portuguese editions.
 
 ## 🗂️ 按任务找表
 
@@ -21,8 +21,10 @@
 ### 🔧 故障排查时
 
 - [curl](sheets/curl/) — 接口不通、下载失败时调 HTTP
+- [tcpdump](sheets/tcpdump/) — 抓包看流量、过滤器定位网络问题
 - [lsof](sheets/lsof/) — 查谁占了端口、文件与进程句柄
 - [systemd](sheets/systemd/) — 服务起不来、查 journal 日志
+- [journalctl](sheets/journalctl/) — 按单元、时间与优先级查系统日志
 - [linux-devops](sheets/linux-devops/) — Linux 与 DevOps 排障合集
 - [claude-bughunter](sheets/claude-bughunter/) — 让 Claude 帮你找 bug
 
@@ -159,7 +161,7 @@
 - [daily-stock-analysis](sheets/daily-stock-analysis/) — daily_stock_analysis 上手速查
 - [kronos](sheets/kronos/) — 金融 K 线基础模型 Kronos（信号先回测再谈）
 
-## 命令行核心（17）
+## 命令行核心（19）
 
 | 速查表 | 说明 | 语言 | 单仓 |
 |---|---|---|---|
@@ -171,6 +173,7 @@
 | [git](sheets/git/) | 版本控制：提交、分支、rebase 与 reflog 救急 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/git-cheatsheet) |
 | [grep](sheets/grep/) | 文本搜索：模式、上下文输出与管道用法 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/grep-cheatsheet) |
 | [jq](sheets/jq/) | JSON 处理：过滤、重组与管道配方 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/jq-cheatsheet) |
+| [journalctl](sheets/journalctl/) | 系统日志：按单元、启动、时间与优先级过滤，脚本化输出格式 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/journalctl-cheatsheet) |
 | [kubectl](sheets/kubectl/) | Kubernetes：资源查看、排障与上下文切换 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/kubectl-cheatsheet) |
 | [lsof](sheets/lsof/) | 查谁占用：端口、文件与进程句柄 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/lsof-cheatsheet) |
 | [regex](sheets/regex/) | 正则表达式：语法、分组、断言与常用模式 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/regex-cheatsheet) |
@@ -178,6 +181,7 @@
 | [ssh](sheets/ssh/) | 远程登录：密钥、隧道、跳板与配置 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/ssh-cheatsheet) |
 | [systemd](sheets/systemd/) | 服务管理：unit、journalctl 与开机自启 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/systemd-cheatsheet) |
 | [tar](sheets/tar/) | 归档打包：创建、查看、解包与压缩 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/tar-cheatsheet) |
+| [tcpdump](sheets/tcpdump/) | 抓包过滤：网卡、主机/端口/协议过滤与抓包文件的写、读、轮转 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/tcpdump-cheatsheet) |
 | [tmux](sheets/tmux/) | 终端复用：会话、窗格与快捷键 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/tmux-cheatsheet) |
 | [vim](sheets/vim/) | 编辑器：移动、编辑、宏与寄存器 | 中文 · EN · ES · PT | [单仓](https://github.com/Ezra-Zhao/vim-cheatsheet) |
 
